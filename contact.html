@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Common Ground is a creative workshop directory: find a small class, save a favourite and try something new.">
+  <title>Get in touch | Common Ground</title>
+  <link rel="icon" href="images/clay.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="contact">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <nav class="navbar" aria-label="Main navigation">
+    <div class="container site-container nav-shell">
+      <a class="navbar-brand brand" href="index.html"><span class="brand-mark" aria-hidden="true">cg.</span> common ground<span class="brand-dot" aria-hidden="true">*</span></a>
+      <button class="btn-outline theme-primary menu-toggle" type="button" data-bs-toggle="drawer" data-bs-target="#siteMenu" aria-controls="siteMenu" aria-expanded="false">Menu <span aria-hidden="true">☰</span></button>
+      <dialog class="lg:drawer drawer-end" id="siteMenu" aria-labelledby="menuTitle">
+        <div class="drawer-header"><h2 id="menuTitle">Explore</h2><button type="button" class="btn-subtle theme-primary" data-bs-dismiss="drawer" aria-label="Close navigation">Close ×</button></div>
+        <div class="drawer-body nav-content">
+          <ul class="navbar-nav"><li class="nav-item"><a class="nav-link" href="index.html">Workshops</a></li><li class="nav-item"><a class="nav-link" href="detail.html">Featured workshop</a></li><li class="nav-item"><a class="nav-link active" href="contact.html" aria-current="page">Get in touch</a></li></ul>
+          <div class="nav-tools"><span class="saved-badge" role="status" aria-live="polite" aria-atomic="true">Saved: <span id="savedCount">0</span></span><button type="button" id="themeBtn" class="btn-outline theme-primary" aria-pressed="false">Dark mode</button></div>
+        </div>
+      </dialog>
+    </div>
+  </nav>
+</header>
+<main id="main" tabindex="-1" class="container site-container page-main">
+  <header class="page-intro"><p class="eyebrow">A question is a good beginning</p><h1>Let’s make a plan.</h1><p class="lead">Ask about a workshop, share an access need, or tell us what you’d love to try.</p></header>
+  <div class="row g-4"><div class="col-12 md:col-8"><form id="contactForm" class="contact-form" novalidate>
+    <p class="form-intro">All fields are required.</p>
+    <div class="row g-4">
+      <div class="col-12 md:col-6"><label class="form-label" for="firstName">First name</label><input class="form-control" id="firstName" name="firstName" autocomplete="given-name" required maxlength="60" aria-describedby="firstNameFeedback"><p class="field-error" id="firstNameFeedback"></p></div>
+      <div class="col-12 md:col-6"><label class="form-label" for="lastName">Last name</label><input class="form-control" id="lastName" name="lastName" autocomplete="family-name" required maxlength="60" aria-describedby="lastNameFeedback"><p class="field-error" id="lastNameFeedback"></p></div>
+      <div class="col-12"><label class="form-label" for="email">Email</label><input class="form-control" type="email" id="email" name="email" autocomplete="email" required maxlength="150" aria-describedby="emailFeedback"><p class="field-error" id="emailFeedback"></p></div>
+      <div class="col-12"><label class="form-label" for="topic">What’s on your mind?</label><select class="form-control" id="topic" name="topic" required aria-describedby="topicFeedback"><option value="">Choose a topic</option><option value="workshop">Workshop question</option><option value="access">Access needs</option><option value="group">A group session</option><option value="other">Something else</option></select><p class="field-error" id="topicFeedback"></p></div>
+      <div class="col-12"><label class="form-label" for="message">Your message</label><p class="input-help" id="messageHelp">Write 10–500 characters. Please leave out sensitive personal information.</p><textarea class="form-control" id="message" name="message" rows="6" required minlength="10" maxlength="500" aria-describedby="messageHelp messageCount messageFeedback"></textarea><p class="character-count" id="messageCount">0 / 500 characters</p><p class="field-error" id="messageFeedback"></p></div>
+      <div class="col-12"><div class="form-field"><input class="check" type="checkbox" id="consent" name="consent" required aria-describedby="consentFeedback"><label class="consent-label" for="consent">I agree to be contacted about my inquiry.</label></div><p class="field-error" id="consentFeedback"></p></div>
+    </div>
+    <button type="submit" class="btn-solid theme-primary">Send message <span aria-hidden="true">→</span></button>
+    <p id="formStatus" class="form-status" role="status" aria-live="polite" aria-atomic="true" tabindex="-1"></p>
+  </form></div>
+  <aside class="col-12 md:col-4"><div class="contact-aside"><span class="aside-number" aria-hidden="true">hello.</span><h2>Not sure where to start?</h2><p>Tell us what sounds interesting. You can mention a workshop, a preferred day, or a skill you’d like to explore.</p><a href="index.html#workshops">Take another look at the workshops →</a><hr><p class="small-note">Include the workshop name so it’s clear which session you’re asking about.</p></div></aside>
+  </div>
+</main>
+<footer class="site-footer"><div class="container site-container footer-layout">
+  <div><a class="brand" href="index.html">common ground.</a><p>A little time. Something handmade.</p></div>
+  <nav aria-label="Footer navigation"><a href="index.html">Workshops</a><a href="detail.html">Featured workshop</a><a href="contact.html">Get in touch</a></nav>
+  <p class="footer-note">Common Ground · Creative workshops<br>Make a little time for something new.</p>
+</div></footer>
+</body>
+</html>
