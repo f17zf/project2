@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Common Ground is a creative workshop directory: find a small class, save a favourite and try something new.">
+  <title>Workshop details | Common Ground</title>
+  <link rel="icon" href="images/clay.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="detail">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <nav class="navbar" aria-label="Main navigation">
+    <div class="container site-container nav-shell">
+      <a class="navbar-brand brand" href="index.html"><span class="brand-mark" aria-hidden="true">cg.</span> common ground<span class="brand-dot" aria-hidden="true">*</span></a>
+      <button class="btn-outline theme-primary menu-toggle" type="button" data-bs-toggle="drawer" data-bs-target="#siteMenu" aria-controls="siteMenu" aria-expanded="false">Menu <span aria-hidden="true">☰</span></button>
+      <dialog class="lg:drawer drawer-end" id="siteMenu" aria-labelledby="menuTitle">
+        <div class="drawer-header"><h2 id="menuTitle">Explore</h2><button type="button" class="btn-subtle theme-primary" data-bs-dismiss="drawer" aria-label="Close navigation">Close ×</button></div>
+        <div class="drawer-body nav-content">
+          <ul class="navbar-nav"><li class="nav-item"><a class="nav-link" href="index.html">Workshops</a></li><li class="nav-item"><a class="nav-link active" href="detail.html" aria-current="page">Featured workshop</a></li><li class="nav-item"><a class="nav-link" href="contact.html">Get in touch</a></li></ul>
+          <div class="nav-tools"><span class="saved-badge" role="status" aria-live="polite" aria-atomic="true">Saved: <span id="savedCount">0</span></span><button type="button" id="themeBtn" class="btn-outline theme-primary" aria-pressed="false">Dark mode</button></div>
+        </div>
+      </dialog>
+    </div>
+  </nav>
+</header>
+<main id="main" tabindex="-1" class="container site-container page-main">
+  <a class="back-link" href="index.html#workshops">← All workshops</a>
+  <header class="page-intro"><p class="eyebrow" id="detailCategory">Ceramics · Featured workshop</p><h1 id="detailTitle">Clay, slowly</h1><p class="lead" id="detailDescription">Shape a small bowl by hand. A little patience, a little mess, something entirely yours.</p><p id="detailNotice" role="status" hidden></p></header>
+  <div class="row g-4 detail-layout">
+    <article class="col-12 md:col-8">
+      <img id="detailImage" class="detail-image" src="images/clay.svg" width="800" height="400" alt="Original illustration of a terracotta bowl, a clay vase and sculpting tools.">
+      <section class="content-section"><p class="eyebrow">Room to experiment</p><h2>A small start. A new skill.</h2><p id="detailOverview">Spend a little time learning by doing, with a friendly host and a small group.</p><p id="detailExtra" class="d-none">You will practise pinch and coil techniques, test a few surface textures, and choose a glaze. Your piece will be fired after the session. Collection arrangements are explained at the workshop.</p><button type="button" id="readMoreBtn" class="btn-outline theme-primary" aria-controls="detailExtra" aria-expanded="false">Read more</button></section>
+      <section class="content-section"><h2>What you’ll take away</h2><p id="detailOutcome">A hand-built bowl, ready to collect after firing.</p><ul class="takeaways"><li>Practical guidance from a workshop host.</li><li>Time to experiment at your own pace.</li><li>A simple next step to keep practising at home.</li></ul></section>
+      <section class="content-section" aria-labelledby="faqTitle"><h2 id="faqTitle">A few things to know.</h2>
+        <div class="accordion theme-primary">
+          <details class="accordion-item" name="workshop-faq"><summary class="accordion-header">Do I need experience?<span class="faq-plus" aria-hidden="true">+</span></summary><div class="accordion-body">No previous experience is needed for beginner sessions. Your host demonstrates each step, and there is time to ask questions.</div></details>
+          <details class="accordion-item" name="workshop-faq"><summary class="accordion-header">What should I bring?<span class="faq-plus" aria-hidden="true">+</span></summary><div class="accordion-body">Materials are included unless the workshop description says otherwise. Wear comfortable clothes you do not mind getting a little messy. For the photography workshop, bring a charged camera phone.</div></details>
+          <details class="accordion-item" name="workshop-faq"><summary class="accordion-header">Can I ask about access needs?<span class="faq-plus" aria-hidden="true">+</span></summary><div class="accordion-body">Yes. Mention your access needs in the contact form, including any questions about seating or step-free routes.</div></details>
+          <details class="accordion-item" name="workshop-faq"><summary class="accordion-header">How do I choose a workshop?<span class="faq-plus" aria-hidden="true">+</span></summary><div class="accordion-body">Start with a skill you’re curious about. Each card shows the type of workshop, session length and price.</div></details>
+        </div>
+      </section>
+    </article>
+    <aside class="col-12 md:col-4" aria-labelledby="detailsTitle"><div class="booking-panel"><p class="eyebrow">The useful details</p><h2 id="detailsTitle">Make a little space.</h2><dl class="event-metadata"><dt>When</dt><dd><span id="detailDate">Saturday, January 16, 2027</span><br><span id="detailTime">10:00 am–12:30 pm</span></dd><dt>Where</dt><dd id="detailLocation">Studio 01 · Ground floor</dd><dt>Your host</dt><dd id="detailHost">Maya Chen</dd></dl>
+      <div class="facts-grid"><div><span>Session</span><strong id="detailDuration">2.5 hours</strong></div><div><span>Cost</span><strong id="detailPrice">$35 CAD</strong></div><div class="fact-wide"><span>Good for</span><strong id="detailLevel">First-timer friendly</strong></div></div>
+      <a id="registerLink" class="btn-solid theme-primary booking-cta" href="contact.html">Ask about this workshop →</a><p class="small-note">Questions? Use the contact page to write an inquiry.</p></div>
+      <p class="sidebar-note">Good things take practice.<br>You don’t have to be good to begin.</p>
+    </aside>
+  </div>
+</main>
+<footer class="site-footer"><div class="container site-container footer-layout">
+  <div><a class="brand" href="index.html">common ground.</a><p>A little time. Something handmade.</p></div>
+  <nav aria-label="Footer navigation"><a href="index.html">Workshops</a><a href="detail.html">Featured workshop</a><a href="contact.html">Get in touch</a></nav>
+  <p class="footer-note">Common Ground · Creative workshops<br>Make a little time for something new.</p>
+</div></footer>
+</body>
+</html>
