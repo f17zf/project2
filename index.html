@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Common Ground is a creative workshop directory: find a small class, save a favourite and try something new.">
+  <title>Creative workshops | Common Ground</title>
+  <link rel="icon" href="images/clay.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="hub">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <nav class="navbar" aria-label="Main navigation">
+    <div class="container site-container nav-shell">
+      <a class="navbar-brand brand" href="index.html"><span class="brand-mark" aria-hidden="true">cg.</span> common ground<span class="brand-dot" aria-hidden="true">*</span></a>
+      <button class="btn-outline theme-primary menu-toggle" type="button" data-bs-toggle="drawer" data-bs-target="#siteMenu" aria-controls="siteMenu" aria-expanded="false">Menu <span aria-hidden="true">☰</span></button>
+      <dialog class="lg:drawer drawer-end" id="siteMenu" aria-labelledby="menuTitle">
+        <div class="drawer-header"><h2 id="menuTitle">Explore</h2><button type="button" class="btn-subtle theme-primary" data-bs-dismiss="drawer" aria-label="Close navigation">Close ×</button></div>
+        <div class="drawer-body nav-content">
+          <ul class="navbar-nav"><li class="nav-item"><a class="nav-link active" href="index.html" aria-current="page">Workshops</a></li><li class="nav-item"><a class="nav-link" href="detail.html">Featured workshop</a></li><li class="nav-item"><a class="nav-link" href="contact.html">Get in touch</a></li></ul>
+          <div class="nav-tools"><span class="saved-badge" role="status" aria-live="polite" aria-atomic="true">Saved: <span id="savedCount">0</span></span><button type="button" id="themeBtn" class="btn-outline theme-primary" aria-pressed="false">Dark mode</button></div>
+        </div>
+      </dialog>
+    </div>
+  </nav>
+</header>
+<main id="main" tabindex="-1">
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container site-container"><div class="row g-4 align-items-center">
+      <div class="col-12 md:col-6 hero-copy">
+        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Small groups. Open minds.</p>
+        <h1 id="heroTitle">Make time<br>to <em>make things.</em></h1>
+        <p class="hero-lead">Trade a little screen time for something hands-on. Creative workshops for curious people, right here in our community.</p>
+        <a class="btn-solid theme-primary hero-cta" href="#workshops">Find your next workshop <span aria-hidden="true">→</span></a>
+        <p class="hero-note">No experience needed. Just bring yourself.</p>
+      </div>
+      <div class="col-12 md:col-6"><figure class="hero-art"><img src="images/clay.svg" width="800" height="400" alt="Original illustration of a handmade clay bowl and vase, with sculpting tools."><figcaption><span>THIS MONTH’S SPOTLIGHT</span><a href="detail.html">Clay, slowly <span aria-hidden="true">→</span></a></figcaption></figure></div>
+    </div></div>
+  </section>
+  <section class="intro-strip" aria-label="The Common Ground approach"><div class="container site-container values-grid">
+    <div><span class="value-number">01 /</span><strong>Start where you are</strong><span>Beginners belong here.</span></div>
+    <div><span class="value-number">02 /</span><strong>Learn by doing</strong><span>More making, less watching.</span></div>
+    <div><span class="value-number">03 /</span><strong>Take something with you</strong><span>A new skill. A new connection.</span></div>
+  </div></section>
+  <section id="workshops" class="directory container site-container" aria-labelledby="workshopsTitle">
+    <div class="section-heading"><div><p class="eyebrow">A little curiosity goes a long way</p><h2 id="workshopsTitle">Find your kind of making.</h2></div><p>8 workshops · January–February 2027</p></div>
+    <p class="save-help">Save a workshop to keep it in mind. Your selection lasts until you leave or reload this page.</p>
+    <div id="eventList" class="row g-4"></div>
+    <noscript><p>This directory needs JavaScript to display the workshops. You can still <a href="contact.html">contact the team</a>.</p></noscript>
+  </section>
+  <section class="closing-note"><div class="container site-container"><p class="eyebrow">Come as you are</p><h2>Your first try is a good place to start.</h2><p>Not sure which workshop fits? Tell us what you’re curious about.</p><a class="btn-outline theme-primary" href="contact.html">Let’s find your workshop <span aria-hidden="true">→</span></a></div></section>
+</main>
+<footer class="site-footer"><div class="container site-container footer-layout">
+  <div><a class="brand" href="index.html">common ground.</a><p>A little time. Something handmade.</p></div>
+  <nav aria-label="Footer navigation"><a href="index.html">Workshops</a><a href="detail.html">Featured workshop</a><a href="contact.html">Get in touch</a></nav>
+  <p class="footer-note">Common Ground · Creative workshops<br>Make a little time for something new.</p>
+</div></footer>
+</body>
+</html>
